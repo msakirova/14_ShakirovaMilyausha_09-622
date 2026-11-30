@@ -1,0 +1,33 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net10.0</TargetFramework>
+    <RootNamespace>_14_ШакироваМиляуша_09_622</RootNamespace>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <None Remove="input\ex01.txt" />
+    <None Remove="input\ex02.txt" />
+    <None Remove="input\ex03.txt" />
+    <None Remove="input\ex04.txt" />
+    <None Remove="input\ex05.txt" />
+    <None Remove="input\ex06.txt" />
+    <None Remove="input\ex07.txt" />
+    <None Remove="input\ex08.txt" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Content Include="input\ex01.txt" />
+    <Content Include="input\ex02.txt" />
+    <Content Include="input\ex03.txt" />
+    <Content Include="input\ex04.txt" />
+    <Content Include="input\ex05.txt" />
+    <Content Include="input\ex06.txt" />
+    <Content Include="input\ex07.txt" />
+    <Content Include="input\ex08.txt" />
+  </ItemGroup>
+
+</Project>
